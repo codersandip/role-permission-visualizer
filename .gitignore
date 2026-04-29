@@ -1,0 +1,26 @@
+/node_modules
+/vendor
+/public/hot
+/public/storage
+storage/
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+yarn.lock
+package-lock.json
+
+# Composer
+composer.lock
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Keep resources/dist out of gitignore so users who install this 
+# package via composer don't have to compile the assets themselves!
